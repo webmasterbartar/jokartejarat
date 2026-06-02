@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>جوکار تجارت — واردات مستقیم کشنده اروپایی</title>
+  <link rel="stylesheet" href="abzar.css"/>
+</head>
+<body class="page">
+  <header class="top-nav" role="banner">
+    <input class="top-nav__state" type="checkbox" id="top-nav-toggle"/>
+    <label class="top-nav__backdrop" for="top-nav-toggle" aria-hidden="true"></label>
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="index.html">جوکار تجارت</a>
+      <label class="top-nav__burger" for="top-nav-toggle">
+        <span class="visually-hidden">باز و بسته کردن فهرست</span>
+        <span class="material-symbols-outlined top-nav__icon-menu" aria-hidden="true">menu</span>
+        <span class="material-symbols-outlined top-nav__icon-close" aria-hidden="true">close</span>
+      </label>
+      <div class="top-nav__panel">
+        <div class="top-nav__panel-head">
+          <span class="top-nav__panel-title">فهرست</span>
+          <label class="top-nav__close" for="top-nav-toggle">
+            <span class="visually-hidden">بستن منو</span>
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </label>
+        </div>
+        <nav class="top-nav__menu" aria-label="ناوبری اصلی">
+          <a class="top-nav__link top-nav__link--active" href="index.html">خانه</a>
+          <a class="top-nav__link" href="archive.html">موجودی خودروها</a>
+          <a class="top-nav__link" href="abzar.html">محاسبه گمرکی</a>
+          <a class="top-nav__link" href="khadamat.html">خدمات ما</a>
+          <a class="top-nav__link" href="blog.html">وبلاگ</a>
+          <a class="top-nav__link" href="darbare.html">درباره ما</a>
+          <a class="top-nav__link" href="tamass.html">تماس با ما</a>
+        </nav>
+        <div class="top-nav__panel-foot">
+          <a class="btn btn--gold btn--nav-cta" href="tamass.html">مشاوره رایگان</a>
+        </div>
+      </div>
+      <div class="top-nav__cta">
+        <a class="btn btn--gold" href="tamass.html">مشاوره رایگان</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="home-hero" aria-labelledby="home-hero-title">
+      <div class="home-hero__bg">
+        <img
+          class="home-hero__img"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXCWYCHmdZQVGz3FgG95X-PRcQfeXg6f2sBGeufZMwJKAzcHe2fBvNY2KtCJMt9pbM4KopN6hjXtaHiUGkEB_0yZZKEE7ihIW2CPJkHTmVaYiNm1YIHUnEuENDG6syXMzm-_wDDYwRxHoPg_rHTx9Dl77-WWSqZPUTTJ_6Tm4V4xHJs-c2GYpPvvUhcfKT7P_T369gzt4jElGdADsPjA9oidkS8uluyPPfQbC_8y_WjiOvL6sQuAdWCgvftG0DQc2VFWIoWoazFEs"
+          alt="کشنده اروپایی در بزرگراه"
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        />
+        <div class="home-hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="home-hero__content">
+        <h1 id="home-hero-title" class="home-hero__title">واردات مستقیم کشنده اروپایی</h1>
+        <p class="home-hero__lead">از انتخاب در اروپا تا ترخیص در گمرک بازرگان</p>
+        <div class="home-hero__actions">
+          <a class="btn btn--gold home-hero__btn" href="abzar.html">محاسبه هزینه واردات</a>
+          <a class="btn btn--glass home-hero__btn" href="archive.html">مشاهده موجودی</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-calc" aria-labelledby="home-calc-title">
+      <div class="home-calc__wrap">
+        <div class="home-calc__card">
+          <div class="home-calc__head">
+            <span class="material-symbols-outlined material-symbols-outlined--lg home-calc__icon" aria-hidden="true">calculate</span>
+            <h2 id="home-calc-title" class="home-calc__title">محاسبه‌گر هوشمند ترخیص</h2>
+          </div>
+          <form class="home-calc__form" action="abzar.html" method="get">
+            <div class="home-calc__field">
+              <label class="home-calc__label" for="home-brand">برند و مدل</label>
+              <select class="home-calc__input home-calc__select" id="home-brand" name="brand">
+                <option value="">انتخاب کنید...</option>
+                <option>Volvo FH 500</option>
+                <option>Scania R 450</option>
+                <option>DAF XF 480</option>
+              </select>
+            </div>
+            <div class="home-calc__field">
+              <label class="home-calc__label" for="home-year">سال ساخت</label>
+              <select class="home-calc__input home-calc__select" id="home-year" name="year">
+                <option>۲۰۲۴</option>
+                <option>۲۰۲۳</option>
+                <option>۲۰۲۲</option>
+              </select>
+            </div>
+            <div class="home-calc__field">
+              <label class="home-calc__label" for="home-price">قیمت خرید (یورو)</label>
+              <input class="home-calc__input home-calc__input--ltr" id="home-price" name="price" type="text" inputmode="decimal" placeholder="مثلا ۸۵,۰۰۰" dir="ltr"/>
+            </div>
+            <div class="home-calc__submit-wrap">
+              <button class="btn home-calc__submit" type="submit">
+                <span>محاسبه آنلاین</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-services" aria-labelledby="home-services-title">
+      <div class="home-services__inner">
+        <header class="home-services__head">
+          <h2 id="home-services-title" class="home-services__title">خدمات ما</h2>
+          <p class="home-services__lead">از انتخاب در اروپا تا تحویل در ایران؛ جوکار تجارت مسیر واردات را برای شما شفاف، سریع و مطمئن نگه می‌دارد.</p>
+        </header>
+        <div class="home-services__grid">
+          <article class="home-svc-card">
+            <div class="home-svc-card__icon" aria-hidden="true">
+              <span class="material-symbols-outlined">support_agent</span>
+            </div>
+            <div class="home-svc-card__body">
+              <h3 class="home-svc-card__title">مشاوره تخصصی واردات</h3>
+              <p class="home-svc-card__text">برآورد هزینه، انتخاب مدل متناسب با قوانین روز و راهنمایی در قراردادهای خرید اروپا.</p>
+            </div>
+          </article>
+          <article class="home-svc-card">
+            <div class="home-svc-card__icon" aria-hidden="true">
+              <span class="material-symbols-outlined">engineering</span>
+            </div>
+            <div class="home-svc-card__body">
+              <h3 class="home-svc-card__title">بازرسی فنی پیش از خرید</h3>
+              <p class="home-svc-card__text">هماهنگی کارشناس و گزارش وضعیت موتور، گیربکس و شاسی قبل از پرداخت در مبدأ.</p>
+            </div>
+          </article>
+          <article class="home-svc-card">
+            <div class="home-svc-card__icon" aria-hidden="true">
+              <span class="material-symbols-outlined">local_shipping</span>
+            </div>
+            <div class="home-svc-card__body">
+              <h3 class="home-svc-card__title">حمل بین‌المللی</h3>
+              <p class="home-svc-card__text">حمل زمینی و دریایی با بیمه کامل و رهگیری مراحل تا رسیدن به گمرک مقصد.</p>
+            </div>
+          </article>
+          <article class="home-svc-card">
+            <div class="home-svc-card__icon" aria-hidden="true">
+              <span class="material-symbols-outlined">fact_check</span>
+            </div>
+            <div class="home-svc-card__body">
+              <h3 class="home-svc-card__title">ترخیص و امور گمرکی</h3>
+              <p class="home-svc-card__text">پیگیری مدارک، محاسبه عوارض و هماهنگی با کارگزاران برای ترخیص سریع‌تر.</p>
+            </div>
+          </article>
+          <article class="home-svc-card">
+            <div class="home-svc-card__icon" aria-hidden="true">
+              <span class="material-symbols-outlined">verified</span>
+            </div>
+            <div class="home-svc-card__body">
+              <h3 class="home-svc-card__title">انطباق با استانداردها</h3>
+              <p class="home-svc-card__text">بررسی Euro و الزامات محیط‌زیست و نوسازی تا کمترین ریسک در ثبت سفارش.</p>
+            </div>
+          </article>
+          <article class="home-svc-card">
+            <div class="home-svc-card__icon" aria-hidden="true">
+              <span class="material-symbols-outlined">handshake</span>
+            </div>
+            <div class="home-svc-card__body">
+              <h3 class="home-svc-card__title">پشتیبانی پس از تحویل</h3>
+              <p class="home-svc-card__text">همراهی در نگهداری، تأمین قطعات و پاسخ به پرسش‌های عملیاتی ناوگان شما.</p>
+            </div>
+          </article>
+        </div>
+        <div class="home-services__foot">
+          <a class="home-inv__all" href="khadamat.html">
+            <span>مشاهدهٔ همهٔ خدمات</span>
+            <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">chevron_left</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-inv" aria-labelledby="home-inv-title">
+      <div class="home-inv__inner">
+        <div class="home-inv__header">
+          <div class="home-inv__titles">
+            <h2 id="home-inv-title" class="home-inv__heading">جدیدترین موجودی‌ها</h2>
+            <p class="home-inv__subtitle">آماده بارگیری و ارسال از گمرکات اروپا</p>
+          </div>
+          <a class="home-inv__all" href="archive.html">
+            <span>مشاهده همه</span>
+            <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">chevron_left</span>
+          </a>
+        </div>
+        <p class="home-inv__scroll-hint">
+          <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">view_carousel</span>
+          <span>برای دیدن بقیهٔ مدل‌ها، صفحه را افقی بکشید</span>
+        </p>
+        <div class="home-inv__track">
+        <div class="home-inv__grid" role="region" aria-label="کاروسل جدیدترین کشنده‌های موجود">
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img
+                class="home-inv-card__img"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8ptETp31l6gZJMTm5gupeZ-Tx1oFLmDP2hBuyzR7Dfqkoc4K_6wbZqneyFtu_hCIrPlB0u8RLl_smm9iz2oW3Z0oV5tLaFTUOgtku_Ps19svvmWWlLazyQR0fq70V49975mYBh_HhBq6wSXdUw-y0Eb5PC_LNhJBUFWFseMX2dXwgKDG2-yh_JHmgaLjlhSAvkD7Y2X6L3bJ8hvy-BsLa-nsI5kTHjo_g2NEKI2hWpQ-cjn0Vn1mGK4kI85J873XGuIcKXZFm3is"
+                alt="Volvo FH 500"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+              <span class="home-inv-card__badge home-inv-card__badge--navy">موجود در اروپا</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Volvo FH 500</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۳ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">125,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 85,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--ok">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--ok" style="width:25%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img
+                class="home-inv-card__img"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb5zGa4aBWrs-YE5F9a_GZEisKSVQb5NofQqEU2BlLV405jDoppUlOH3vCQW6P0oSpv8DZsu5Sp6sSVmRC3NTpsjJPlwr9bgUkHkKFQjJzAGcnTn-rLe-tyZuCorhV_7k4H5qBiGwSZSKeE8K1dND25M7zZzQV-70y4pC0w25FwD_x-087vvIZePqgx4NwnC16We2f-BlSabV01EQHGfkH6i-W6whOhwcxomcFzZoI7fvaB2qn3wn0oPojavuhC1VqWAwrKvrO7yE"
+                alt="Scania R 450"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+              <span class="home-inv-card__badge home-inv-card__badge--info">در مسیر گمرک</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Scania R 450</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۲ • دنده دستی</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">210,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 72,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--info">در حال حمل</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--info" style="width:60%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img
+                class="home-inv-card__img"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuANbX-7ClUTWc07MDRTSmSXrTULmLiAPXThd9PtVU8jOXe7M-Mbw5z8mA6yANc22Wxzxf2GR6ZJ1SvRXnYN_HG19TXW8okryspRyB4V2dBSMIthVBB82Vh7wmRBl1c94eBrNN9Jaf72VqtNQ8C2zInSvhH7yPTXaRzt_NtruJtyg_8SARAGzpu2fdsAwM6pGOqP4Uf_1AcyFA6rvrP5vnWssiLqzCTUuOjFQc0s1cIhDXyOHMkjRbOvtiZFqm6qF5zTcGJ2N4MhQ3o"
+                alt="DAF XF 480"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+              <span class="home-inv-card__badge home-inv-card__badge--navy">موجود در اروپا</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">DAF XF 480</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۴ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">50,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 95,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--ok">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--ok" style="width:10%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img
+                class="home-inv-card__img"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRIx9jBOOdVoEKlP2CifjZTCopN8A8NdXtkcMzHfIoSgmWQFO9jV2yVglziVVn-BACm74NXbZ2F6-alcbRD0lDrZITAo4oQrj8BJInDLVzQ4UglkJYnMwN90D2nT77DUb1U-uEIyrRYJHFfBsTe7G3o5fB77XhasuTgCZeFlFhhuGj2NjB26aHTizfptcSUmLfKYTvHFdVLMwhVPN_oaRnDcTuJ5_NoO8kKKawxpbOjp1rXIqdWMZkgsnS7jOd6lYfahy7nbOqdTI"
+                alt="Mercedes Actros"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+              <span class="home-inv-card__badge home-inv-card__badge--gold">پیشنهاد ویژه</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Mercedes Actros</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۳ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">85,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 89,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--accent">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--accent" style="width:20%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img class="home-inv-card__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8ptETp31l6gZJMTm5gupeZ-Tx1oFLmDP2hBuyzR7Dfqkoc4K_6wbZqneyFtu_hCIrPlB0u8RLl_smm9iz2oW3Z0oV5tLaFTUOgtku_Ps19svvmWWlLazyQR0fq70V49975mYBh_HhBq6wSXdUw-y0Eb5PC_LNhJBUFWFseMX2dXwgKDG2-yh_JHmgaLjlhSAvkD7Y2X6L3bJ8hvy-BsLa-nsI5kTHjo_g2NEKI2hWpQ-cjn0Vn1mGK4kI85J873XGuIcKXZFm3is" alt="Volvo FH 540" width="640" height="360" loading="lazy"/>
+              <span class="home-inv-card__badge home-inv-card__badge--gold">پیشنهاد ویژه</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Volvo FH 540</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۴ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">98,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 92,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--ok">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--ok" style="width:45%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img class="home-inv-card__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb5zGa4aBWrs-YE5F9a_GZEisKSVQb5NofQqEU2BlLV405jDoppUlOH3vCQW6P0oSpv8DZsu5Sp6sSVmRC3NTpsjJPlwr9bgUkHkKFQjJzAGcnTn-rLe-tyZuCorhV_7k4H5qBiGwSZSKeE8K1dND25M7zZzQV-70y4pC0w25FwD_x-087vvIZePqgx4NwnC16We2f-BlSabV01EQHGfkH6i-W6whOhwcxomcFzZoI7fvaB2qn3wn0oPojavuhC1VqWAwrKvrO7yE" alt="Scania S 500" width="640" height="360" loading="lazy"/>
+              <span class="home-inv-card__badge home-inv-card__badge--navy">موجود در اروپا</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Scania S 500</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۳ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">142,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 88,500</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--ok">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--ok" style="width:15%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img class="home-inv-card__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANbX-7ClUTWc07MDRTSmSXrTULmLiAPXThd9PtVU8jOXe7M-Mbw5z8mA6yANc22Wxzxf2GR6ZJ1SvRXnYN_HG19TXW8okryspRyB4V2dBSMIthVBB82Vh7wmRBl1c94eBrNN9Jaf72VqtNQ8C2zInSvhH7yPTXaRzt_NtruJtyg_8SARAGzpu2fdsAwM6pGOqP4Uf_1AcyFA6rvrP5vnWssiLqzCTUuOjFQc0s1cIhDXyOHMkjRbOvtiZFqm6qF5zTcGJ2N4MhQ3o" alt="DAF XG+ 530" width="640" height="360" loading="lazy"/>
+              <span class="home-inv-card__badge home-inv-card__badge--info">در مسیر گمرک</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">DAF XG+ 530</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۴ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">62,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 99,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--info">در حال حمل</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--info" style="width:55%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img class="home-inv-card__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRIx9jBOOdVoEKlP2CifjZTCopN8A8NdXtkcMzHfIoSgmWQFO9jV2yVglziVVn-BACm74NXbZ2F6-alcbRD0lDrZITAo4oQrj8BJInDLVzQ4UglkJYnMwN90D2nT77DUb1U-uEIyrRYJHFfBsTe7G3o5fB77XhasuTgCZeFlFhhuGj2NjB26aHTizfptcSUmLfKYTvHFdVLMwhVPN_oaRnDcTuJ5_NoO8kKKawxpbOjp1rXIqdWMZkgsnS7jOd6lYfahy7nbOqdTI" alt="MAN TGX 510" width="640" height="360" loading="lazy"/>
+              <span class="home-inv-card__badge home-inv-card__badge--navy">موجود در اروپا</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">MAN TGX 510</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۲ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">178,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 76,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--ok">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--ok" style="width:30%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img class="home-inv-card__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8ptETp31l6gZJMTm5gupeZ-Tx1oFLmDP2hBuyzR7Dfqkoc4K_6wbZqneyFtu_hCIrPlB0u8RLl_smm9iz2oW3Z0oV5tLaFTUOgtku_Ps19svvmWWlLazyQR0fq70V49975mYBh_HhBq6wSXdUw-y0Eb5PC_LNhJBUFWFseMX2dXwgKDG2-yh_JHmgaLjlhSAvkD7Y2X6L3bJ8hvy-BsLa-nsI5kTHjo_g2NEKI2hWpQ-cjn0Vn1mGK4kI85J873XGuIcKXZFm3is" alt="Iveco S-Way 490" width="640" height="360" loading="lazy"/>
+              <span class="home-inv-card__badge home-inv-card__badge--info">در مسیر گمرک</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Iveco S-Way 490</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۳ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">115,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 81,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--info">در حال حمل</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--info" style="width:48%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img class="home-inv-card__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb5zGa4aBWrs-YE5F9a_GZEisKSVQb5NofQqEU2BlLV405jDoppUlOH3vCQW6P0oSpv8DZsu5Sp6sSVmRC3NTpsjJPlwr9bgUkHkKFQjJzAGcnTn-rLe-tyZuCorhV_7k4H5qBiGwSZSKeE8K1dND25M7zZzQV-70y4pC0w25FwD_x-087vvIZePqgx4NwnC16We2f-BlSabV01EQHGfkH6i-W6whOhwcxomcFzZoI7fvaB2qn3wn0oPojavuhC1VqWAwrKvrO7yE" alt="Renault T High 520" width="640" height="360" loading="lazy"/>
+              <span class="home-inv-card__badge home-inv-card__badge--navy">موجود در اروپا</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Renault T High 520</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۱ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">240,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 68,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--ok">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--ok" style="width:12%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img class="home-inv-card__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANbX-7ClUTWc07MDRTSmSXrTULmLiAPXThd9PtVU8jOXe7M-Mbw5z8mA6yANc22Wxzxf2GR6ZJ1SvRXnYN_HG19TXW8okryspRyB4V2dBSMIthVBB82Vh7wmRBl1c94eBrNN9Jaf72VqtNQ8C2zInSvhH7yPTXaRzt_NtruJtyg_8SARAGzpu2fdsAwM6pGOqP4Uf_1AcyFA6rvrP5vnWssiLqzCTUuOjFQc0s1cIhDXyOHMkjRbOvtiZFqm6qF5zTcGJ2N4MhQ3o" alt="Volvo FM 460" width="640" height="360" loading="lazy"/>
+              <span class="home-inv-card__badge home-inv-card__badge--gold">پیشنهاد ویژه</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Volvo FM 460</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۲ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">190,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 74,500</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--accent">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--accent" style="width:22%"></span></div>
+              </div>
+            </div>
+          </a>
+
+          <a class="home-inv-card" href="sigle.html">
+            <div class="home-inv-card__media">
+              <img class="home-inv-card__img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRIx9jBOOdVoEKlP2CifjZTCopN8A8NdXtkcMzHfIoSgmWQFO9jV2yVglziVVn-BACm74NXbZ2F6-alcbRD0lDrZITAo4oQrj8BJInDLVzQ4UglkJYnMwN90D2nT77DUb1U-uEIyrRYJHFfBsTe7G3o5fB77XhasuTgCZeFlFhhuGj2NjB26aHTizfptcSUmLfKYTvHFdVLMwhVPN_oaRnDcTuJ5_NoO8kKKawxpbOjp1rXIqdWMZkgsnS7jOd6lYfahy7nbOqdTI" alt="Mercedes Arocs 3348" width="640" height="360" loading="lazy"/>
+              <span class="home-inv-card__badge home-inv-card__badge--navy">موجود در اروپا</span>
+            </div>
+            <div class="home-inv-card__body">
+              <h3 class="home-inv-card__name">Mercedes Arocs 3348</h3>
+              <p class="home-inv-card__meta">مدل ۲۰۲۰ • اتوماتیک</p>
+              <div class="home-inv-card__stats">
+                <div class="home-inv-card__stat">
+                  <span class="home-inv-card__stat-label">کارکرد</span>
+                  <span class="home-inv-card__stat-value" dir="ltr">310,000 km</span>
+                </div>
+                <div class="home-inv-card__stat home-inv-card__stat--end">
+                  <span class="home-inv-card__stat-label">قیمت تخمینی</span>
+                  <span class="home-inv-card__stat-value home-inv-card__stat-value--gold" dir="ltr">€ 71,000</span>
+                </div>
+              </div>
+              <div class="home-inv-card__progress-block">
+                <div class="home-inv-card__progress-head">
+                  <span class="home-inv-card__progress-label">وضعیت واردات</span>
+                  <span class="home-inv-card__progress-status home-inv-card__progress-status--ok">آماده خرید</span>
+                </div>
+                <div class="home-inv-card__bar" role="presentation"><span class="home-inv-card__bar-fill home-inv-card__bar-fill--ok" style="width:18%"></span></div>
+              </div>
+            </div>
+          </a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-doc" aria-labelledby="home-doc-title">
+      <div class="home-doc__deco" aria-hidden="true"></div>
+      <div class="home-doc__inner">
+        <div class="home-doc__icon-wrap" aria-hidden="true">
+          <span class="material-symbols-outlined material-symbols-outlined--lg home-doc__icon">picture_as_pdf</span>
+        </div>
+        <h2 id="home-doc-title" class="home-doc__title">دانلود چک‌لیست مدارک گمرکی</h2>
+        <p class="home-doc__lead">برای دریافت فایل جامع راهنمای مدارک مورد نیاز جهت ترخیص کشنده از گمرک بازرگان، شماره موبایل خود را وارد کنید.</p>
+        <form class="home-doc__form" action="tamass.html" method="get">
+          <input class="home-doc__input" type="tel" name="mobile" inputmode="numeric" autocomplete="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" dir="ltr"/>
+          <button class="btn home-doc__btn" type="submit">
+            <span>دریافت فایل</span>
+            <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">download</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="home-faq" aria-labelledby="home-faq-title">
+      <div class="home-faq__inner">
+        <div class="home-faq__intro">
+          <h2 id="home-faq-title" class="home-faq__heading">سوالات متداول رانندگان</h2>
+          <p class="home-faq__sub">پاسخ به پرتکرارترین پرسش‌های شما دربارهٔ واردات</p>
+        </div>
+        <div class="home-faq__list">
+          <details class="home-faq__item" open>
+            <summary class="home-faq__summary">
+              <span>پروسه واردات کشنده چقدر زمان می‌برد؟</span>
+              <span class="material-symbols-outlined home-faq__chevron" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="home-faq__panel">
+              به طور معمول، فرآیند خرید، حمل تا گمرک بازرگان و انجام امور ترخیص گمرکی بین ۴۵ تا ۶۰ روز کاری زمان می‌برد. این زمان بسته به شرایط مرزی و نوع کشنده ممکن است کمی متغیر باشد.
+            </div>
+          </details>
+          <details class="home-faq__item">
+            <summary class="home-faq__summary">
+              <span>آیا امکان خرید اقساطی وجود دارد؟</span>
+              <span class="material-symbols-outlined home-faq__chevron" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="home-faq__panel">
+              در حال حاضر تمرکز جوکار تجارت بر روی خریدهای نقدی با بهترین قیمت تضمینی است. با این حال، برای مشتریان وفادار شرایط ویژه‌ای در نظر گرفته می‌شود.
+            </div>
+          </details>
+          <details class="home-faq__item">
+            <summary class="home-faq__summary">
+              <span>چه مدارکی برای ترخیص نیاز است؟</span>
+              <span class="material-symbols-outlined home-faq__chevron" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="home-faq__panel">
+              کارت هوشمند ناوگان، کارت بازرگانی (در صورت وجود)، و مدارک شناسایی معتبر. برای دریافت لیست کامل، پیشنهاد می‌کنیم
+              <a href="abzar.html">چک‌لیست مدارک</a>
+              در صفحهٔ ابزارها را ببینید.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner site-footer__inner--stack">
+      <div class="site-footer__block">
+        <a class="site-footer__brand site-footer__brand-link" href="index.html">جوکار تجارت</a>
+        <p class="site-footer__tagline">همراه مطمئن شما در واردات خودروهای سنگین</p>
+      </div>
+      <nav class="site-footer__sitemap" aria-label="نقشهٔ سایت">
+        <a href="index.html">خانه</a>
+        <a href="archive.html">موجودی خودروها</a>
+        <a href="abzar.html">محاسبه گمرکی</a>
+        <a href="khadamat.html">خدمات ما</a>
+        <a href="blog.html">وبلاگ</a>
+        <a href="darbare.html">درباره ما</a>
+        <a href="tamass.html">تماس با ما</a>
+      </nav>
+      <p class="site-footer__copy site-footer__copy--accent">© ۱۴۰۴ جوکار تجارت. تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,437 @@
+/* -------------------------------------------------------------------------- */
+/* Site footer (jt-footer)                                                    */
+/* -------------------------------------------------------------------------- */
+
+.jt-footer {
+  margin-top: auto;
+  color: rgba(244, 244, 244, 0.9);
+}
+
+.jt-footer__container {
+  width: 100%;
+  max-width: var(--max-content);
+  margin-inline: auto;
+  padding-inline: var(--space-container);
+}
+
+/* CTA band */
+.jt-footer__cta {
+  background: linear-gradient(135deg, #243652 0%, #1b263b 48%, #162033 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.jt-footer__cta-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.25rem;
+  padding-block: 1.75rem;
+}
+
+.jt-footer__cta-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--color-text-light);
+}
+
+.jt-footer__cta-lead {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  font-weight: 400;
+  color: rgba(244, 244, 244, 0.72);
+  max-width: 36rem;
+}
+
+.jt-footer__cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.jt-footer__cta-actions .jt-footer__btn {
+  flex: 1 1 calc(50% - 0.3rem);
+  min-width: 9rem;
+}
+
+.jt-footer__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.jt-footer__btn .material-symbols-outlined {
+  font-size: 1.1rem;
+}
+
+.jt-footer__btn--primary {
+  color: var(--color-navy-deep);
+  background: var(--color-accent-gold);
+}
+
+.jt-footer__btn--primary:hover {
+  background: #ebb252;
+}
+
+.jt-footer__btn--ghost {
+  color: var(--color-text-light);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.jt-footer__btn--ghost:hover {
+  color: var(--color-accent-gold);
+  border-color: rgba(224, 159, 62, 0.45);
+}
+
+/* Main */
+.jt-footer__main {
+  background: linear-gradient(180deg, #1b263b 0%, #141e30 100%);
+  padding-block: 2.5rem 2rem;
+}
+
+.jt-footer__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 1rem;
+}
+
+.jt-footer__col--brand,
+.jt-footer__col--contact {
+  grid-column: 1 / -1;
+}
+
+.jt-footer__heading {
+  margin: 0 0 0.85rem;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--color-accent-gold);
+}
+
+/* Brand column */
+.jt-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  color: inherit;
+  margin-bottom: 0.75rem;
+}
+
+.jt-footer__mark {
+  display: inline-flex;
+  color: var(--color-accent-gold);
+  flex-shrink: 0;
+}
+
+.jt-footer__logo-img {
+  display: block;
+  height: 2.25rem;
+  width: auto;
+  max-width: 7rem;
+  object-fit: contain;
+}
+
+.jt-footer__brand-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-accent-gold);
+}
+
+.jt-footer__about {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  font-weight: 400;
+  color: rgba(244, 244, 244, 0.72);
+  max-width: none;
+}
+
+.jt-footer__trust {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem 0.75rem;
+}
+
+.jt-footer__trust li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: rgba(244, 244, 244, 0.82);
+}
+
+.jt-footer__trust .material-symbols-outlined {
+  font-size: 1rem;
+  color: var(--color-accent-gold);
+}
+
+.jt-footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.jt-footer__social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: var(--radius-md);
+  color: var(--color-text-light);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.jt-footer__social-link:hover {
+  color: var(--color-accent-gold);
+  border-color: rgba(224, 159, 62, 0.4);
+  background: rgba(224, 159, 62, 0.1);
+}
+
+.jt-footer__social-link .material-symbols-outlined {
+  font-size: 1.15rem;
+}
+
+/* Link lists */
+.jt-footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.jt-footer__links a {
+  color: rgba(244, 244, 244, 0.82);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  transition: color 0.2s ease;
+}
+
+.jt-footer__links a:hover {
+  color: var(--color-accent-gold);
+}
+
+/* Contact */
+.jt-footer__contact {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.jt-footer__contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.jt-footer__contact-icon {
+  font-size: 1.15rem;
+  color: var(--color-accent-gold);
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.jt-footer__contact-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.jt-footer__contact-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: rgba(244, 244, 244, 0.5);
+}
+
+.jt-footer__contact-value {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(244, 244, 244, 0.9);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.jt-footer__contact-value:hover {
+  color: var(--color-accent-gold);
+}
+
+/* Bottom bar */
+.jt-footer__bottom {
+  background: #0f1724;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.jt-footer__bottom-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  padding-block: 1rem;
+  text-align: center;
+}
+
+.jt-footer__copy {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: rgba(244, 244, 244, 0.55);
+}
+
+.jt-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem 1rem;
+}
+
+.jt-footer__legal a {
+  color: rgba(244, 244, 244, 0.62);
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.jt-footer__legal a:hover {
+  color: var(--color-accent-gold);
+}
+
+/* Layout — تبلت */
+@media (min-width: 640px) {
+  .jt-footer__cta-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .jt-footer__cta-actions {
+    flex-shrink: 0;
+  }
+
+  .jt-footer__cta-actions .jt-footer__btn {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .jt-footer__grid {
+    gap: 2rem 1.5rem;
+  }
+
+  .jt-footer__col--contact {
+    grid-column: auto;
+  }
+
+  .jt-footer__about {
+    max-width: 22rem;
+  }
+
+  .jt-footer__trust {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .jt-footer__bottom-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: start;
+  }
+
+  .jt-footer__legal {
+    justify-content: flex-end;
+  }
+}
+
+/* Layout — دسکتاپ */
+@media (min-width: 992px) {
+  .jt-footer__grid {
+    grid-template-columns: 1.35fr 1fr 1fr 1.1fr;
+    gap: 2rem;
+  }
+
+  .jt-footer__col--brand,
+  .jt-footer__col--contact {
+    grid-column: auto;
+  }
+}
+
+/* موبایل خیلی باریک */
+@media (max-width: 380px) {
+  .jt-footer__grid {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+
+  .jt-footer__col--brand,
+  .jt-footer__col--contact {
+    grid-column: auto;
+  }
+
+  .jt-footer__trust {
+    grid-template-columns: 1fr;
+  }
+
+  .jt-footer__cta-actions .jt-footer__btn {
+    flex: 1 1 100%;
+  }
+}
+
+/* Hide legacy footer */
+.site-footer {
+  display: none !important;
+}
+
+/* Sticky footer layout */
+body.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+body.page > .jt-header {
+  flex-shrink: 0;
+}
+
+body.page > main {
+  flex: 1 0 auto;
+}
+
+body.page > .jt-footer {
+  flex-shrink: 0;
+}

@@ -1,0 +1,22 @@
+# Theme-only repo: ignore everything except allowed paths below
+/*
+!/.gitignore
+!/README.md
+!/wp-content/
+
+/wp-content/*
+!/wp-content/themes/
+
+/wp-content/themes/*
+!/wp-content/themes/index.php
+!/wp-content/themes/jokar-tejarat/
+!/wp-content/themes/jokar tejarat/
+
+# Theme cache
+wp-content/themes/jokar-tejarat/.cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>موجودی کامیون‌های وارداتی و قطعات — جوکار تجارت</title>
+  <link rel="stylesheet" href="abzar.css"/>
+</head>
+<body class="page">
+  <header class="top-nav" role="banner">
+    <input class="top-nav__state" type="checkbox" id="top-nav-toggle"/>
+    <label class="top-nav__backdrop" for="top-nav-toggle" aria-hidden="true"></label>
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="index.html">جوکار تجارت</a>
+      <label class="top-nav__burger" for="top-nav-toggle">
+        <span class="visually-hidden">باز و بسته کردن فهرست</span>
+        <span class="material-symbols-outlined top-nav__icon-menu" aria-hidden="true">menu</span>
+        <span class="material-symbols-outlined top-nav__icon-close" aria-hidden="true">close</span>
+      </label>
+      <div class="top-nav__panel">
+        <div class="top-nav__panel-head">
+          <span class="top-nav__panel-title">فهرست</span>
+          <label class="top-nav__close" for="top-nav-toggle">
+            <span class="visually-hidden">بستن منو</span>
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </label>
+        </div>
+        <nav class="top-nav__menu" aria-label="ناوبری اصلی">
+          <a class="top-nav__link" href="index.html">خانه</a>
+          <a class="top-nav__link top-nav__link--active" href="archive.html">موجودی خودروها</a>
+          <a class="top-nav__link" href="abzar.html">محاسبه گمرکی</a>
+          <a class="top-nav__link" href="khadamat.html">خدمات ما</a>
+          <a class="top-nav__link" href="blog.html">وبلاگ</a>
+          <a class="top-nav__link" href="darbare.html">درباره ما</a>
+          <a class="top-nav__link" href="tamass.html">تماس با ما</a>
+        </nav>
+        <div class="top-nav__panel-foot">
+          <a class="btn btn--gold btn--nav-cta" href="tamass.html">مشاوره رایگان</a>
+        </div>
+      </div>
+      <div class="top-nav__cta">
+        <a class="btn btn--gold" href="tamass.html">مشاوره رایگان</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="archive-page">
+    <input class="archive-filter-drawer__state" type="checkbox" id="archive-filter-drawer" aria-hidden="true"/>
+    <label class="archive-filter-drawer__backdrop" for="archive-filter-drawer" aria-hidden="true"></label>
+    <label class="archive-filter-fab" for="archive-filter-drawer">
+      <span class="material-symbols-outlined archive-filter-fab__icon" aria-hidden="true">tune</span>
+      <span class="archive-filter-fab__label">فیلترها</span>
+    </label>
+
+    <div class="archive-layout">
+      <aside class="archive-filters" aria-label="فیلترهای موجودی">
+        <div class="archive-filters__sheet">
+          <div class="archive-filters__mobile-head">
+            <h3 class="archive-filters__mobile-title text-headline-section">فیلترها</h3>
+            <label class="archive-filters__close" for="archive-filter-drawer">
+              <span class="visually-hidden">بستن فیلترها</span>
+              <span class="material-symbols-outlined" aria-hidden="true">close</span>
+            </label>
+          </div>
+
+          <div class="archive-filters__card">
+            <div class="archive-filters__head archive-filters__head--desktop">
+              <h3 id="archive-filters-heading" class="archive-filters__title text-headline-section">فیلترها</h3>
+              <span class="material-symbols-outlined archive-filters__icon" aria-hidden="true">tune</span>
+            </div>
+
+            <div class="archive-filters__section">
+              <h4 class="archive-filters__label text-body-bold">سازنده</h4>
+              <div class="archive-filters__list">
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox"/>
+                  <span class="archive-filter-row__text">Volvo</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox" checked/>
+                  <span class="archive-filter-row__text">Scania</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox"/>
+                  <span class="archive-filter-row__text">DAF</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox"/>
+                  <span class="archive-filter-row__text">Renault</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox"/>
+                  <span class="archive-filter-row__text">Mercedes-Benz</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="archive-filters__section">
+              <h4 class="archive-filters__label text-body-bold">وضعیت کامیون</h4>
+              <div class="archive-filters__list">
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__radio" type="radio" name="archive-condition"/>
+                  <span class="archive-filter-row__text">کامیون‌های جدید اروپایی</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__radio" type="radio" name="archive-condition" checked/>
+                  <span class="archive-filter-row__text">کارکرده زیر ۵ سال</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__radio" type="radio" name="archive-condition"/>
+                  <span class="archive-filter-row__text">کارکرده تا ۱۰ سال</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="archive-filters__section">
+              <h4 class="archive-filters__label text-body-bold">قطعات و لوازم یدکی</h4>
+              <div class="archive-filters__list">
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox"/>
+                  <span class="archive-filter-row__text">لاستیک‌ها</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox"/>
+                  <span class="archive-filter-row__text">قطعات استوک</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="archive-filters__section archive-filters__section--last">
+              <h4 class="archive-filters__label text-body-bold">وضعیت واردات</h4>
+              <div class="archive-filters__list">
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox" checked/>
+                  <span class="archive-filter-row__text archive-filter-row__text--success text-body-bold">آماده تحویل</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox" checked/>
+                  <span class="archive-filter-row__text archive-filter-row__text--info text-body-bold">در گمرک</span>
+                </label>
+                <label class="archive-filter-row">
+                  <input class="archive-filter-row__check" type="checkbox"/>
+                  <span class="archive-filter-row__text archive-filter-row__text--gold text-body-bold">در مسیر ترانزیت</span>
+                </label>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="archive-filters__submit">
+            <span class="material-symbols-outlined archive-filters__submit-icon" aria-hidden="true">check_circle</span>
+            اعمال فیلترها
+          </button>
+        </div>
+      </aside>
+
+      <div class="archive-main">
+        <header class="archive-intro">
+          <h1 class="archive-intro__title text-display-hero">موجودی کامیون‌های وارداتی و قطعات</h1>
+          <p class="archive-intro__lead text-body-main">
+            لیست به‌روز کشنده‌های اروپایی و قطعات اورجینال در ناوگان جوکار تجارت؛ فیلتر و مقایسه بر اساس برند، وضعیت فنی و مرحلهٔ واردات.
+          </p>
+        </header>
+
+        <div class="archive-toolbar">
+          <p class="archive-toolbar__count text-body-main"><strong class="archive-toolbar__strong">۹</strong> قلم در این صفحه — مجموع <strong class="archive-toolbar__strong">۱۱۸</strong> آگهی فعال</p>
+        </div>
+
+        <div class="archive-tabs" role="tablist" aria-label="نوع موجودی">
+          <button type="button" class="archive-tabs__btn archive-tabs__btn--active" role="tab" aria-selected="true">کامیون‌های اروپایی</button>
+          <button type="button" class="archive-tabs__btn" role="tab" aria-selected="false">کامیون‌های کارکرده</button>
+          <button type="button" class="archive-tabs__btn" role="tab" aria-selected="false">قطعات یدکی</button>
+        </div>
+
+        <div class="archive-tags" aria-label="فیلترهای فعال">
+          <span class="archive-tag">
+            Scania
+            <button type="button" class="archive-tag__remove" aria-label="حذف فیلتر Scania">
+              <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">close</span>
+            </button>
+          </span>
+          <span class="archive-tag">
+            کارکرده زیر ۵ سال
+            <button type="button" class="archive-tag__remove" aria-label="حذف فیلتر سن">
+              <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">close</span>
+            </button>
+          </span>
+          <button type="button" class="archive-tag archive-tag--clear">پاک کردن همه</button>
+        </div>
+
+        <div class="archive-grid">
+          <!-- 1 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="Scania R500" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOIPNz4CvlFIt2m7ydEh8XwkffatT72XAmJGNSuhx0AYBp_d_UBuWBg7crnUYFqsD57vYEbh27Q9LqdRSOGoxxJAmPxom8znxiDf74Kj1_n_wVY0_D9_gWbIlGECgAnRypEWWAdRVxHJGXTU4aIpW8AeMcD-ZSj4tmA26iRsXXk9z4JYP3MSgZn_ASbArIQ6ze00e-r221Fvib9aYOL6sIN80ygJVg1O_r988LXiimTQwBZeiVuBAhpsjOjhU82xHc887OWh3fBmc"/>
+              <span class="archive-card__badge archive-card__badge--success">آماده تحویل</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">Scania R500 V8</h2>
+              <p class="archive-card__meta">مدل ۲۰۲۱ • وارداتی • Euro 6</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۲۵۰,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">Opticruise اتوماتیک</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۴×۲ کشنده</dd>
+                </div>
+              </dl>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۸۵,۰۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--solid">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 2 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="Volvo FH16" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu55cI7RDQR3vGYJBBwGvArzUYjkZAWHhYq0RKFLAol2JMRszcGZBSOXOztX0fTNDXKuQnu63jWRb1Tv-lY0XPel0gFdemyxyF8RA4sjNOIglphY_ScqdpxC_UIQPM9R_hv2GPQ981QY4asiNRPldsjukF6aZ6JXe6pI0zRTxM6rChAoa8dIBGqx1jwRpSabOzAA2urx3qf8jw-E5pgmhJrgY13V0NfBHgDL_qlhTiBhBEi2pLJ4LU-EGRxJCuIsAvD4K3HpjmcUw"/>
+              <span class="archive-card__badge archive-card__badge--info">در گمرک (بازرگان)</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">Volvo FH16 750</h2>
+              <p class="archive-card__meta">مدل ۲۰۲۰ • فول آپشن • Euro 6</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۳۲۰,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">I-Shift اتوماتیک</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۶×۲ تگ‌اکسل</dd>
+                </div>
+              </dl>
+              <div class="archive-card__progress">
+                <div class="archive-card__progress-track" aria-hidden="true">
+                  <div class="archive-card__progress-fill archive-card__progress-fill--info" style="width: 80%"></div>
+                </div>
+                <p class="archive-card__progress-note text-caption-xs">۸۰٪ پیشرفت ترخیص</p>
+              </div>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۹۲,۵۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--solid">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 3 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="DAF XF 480" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC82BqPry2mBqNQxVgbXm2EXkzod8vgMi0Un3hJEgOsGx2ivSMViDiv4v1d0pWC5gHtTlRKn2wipisNoR64Wx7qhcIx6Yrnv6HaeMLnqAgfKf_9HxCnFvi9q1dNh-DetxDuJsgM4G26E4MRhhFgpTDzDsHdwzfIkxCLzeqEficAWOYAu52C77oAmu8GIAay4tUGY6P7r-_4KZcV2vDMk3lnIxzGz0idZNAYPzer0w39n5LTpZ-YTOi8Xyq3QX_UIAYTscKYy0lI1PA"/>
+              <span class="archive-card__badge archive-card__badge--transit">در مسیر ترانزیت</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">DAF XF 480 Super Space</h2>
+              <p class="archive-card__meta">مدل ۲۰۱۹ • Euro 6 • کفی استاندارد</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۴۱۰,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">TraXon اتوماتیک</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۴×۲</dd>
+                </div>
+              </dl>
+              <div class="archive-card__progress">
+                <div class="archive-card__progress-track" aria-hidden="true">
+                  <div class="archive-card__progress-fill archive-card__progress-fill--gold" style="width: 45%"></div>
+                </div>
+                <p class="archive-card__progress-note text-caption-xs">۴۵٪ مسیر ترانزیت طی شده</p>
+              </div>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۶۸,۰۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--outline">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 4 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="Mercedes-Benz Actros" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu55cI7RDQR3vGYJBBwGvArzUYjkZAWHhYq0RKFLAol2JMRszcGZBSOXOztX0fTNDXKuQnu63jWRb1Tv-lY0XPel0gFdemyxyF8RA4sjNOIglphY_ScqdpxC_UIQPM9R_hv2GPQ981QY4asiNRPldsjukF6aZ6JXe6pI0zRTxM6rChAoa8dIBGqx1jwRpSabOzAA2urx3qf8jw-E5pgmhJrgY13V0NfBHgDL_qlhTiBhBEi2pLJ4LU-EGRxJCuIsAvD4K3HpjmcUw"/>
+              <span class="archive-card__badge archive-card__badge--transit">در مسیر ترانزیت</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">Mercedes-Benz Actros 1853</h2>
+              <p class="archive-card__meta">مدل ۲۰۲۲ • StreamSpace • Euro 6</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۱۸۵,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">PowerShift 3</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۴×۲</dd>
+                </div>
+              </dl>
+              <div class="archive-card__progress">
+                <div class="archive-card__progress-track" aria-hidden="true">
+                  <div class="archive-card__progress-fill archive-card__progress-fill--gold" style="width: 62%"></div>
+                </div>
+                <p class="archive-card__progress-note text-caption-xs">۶۲٪ مسیر ترانزیت</p>
+              </div>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۸۸,۲۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--solid">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 5 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="Renault T High" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOIPNz4CvlFIt2m7ydEh8XwkffatT72XAmJGNSuhx0AYBp_d_UBuWBg7crnUYFqsD57vYEbh27Q9LqdRSOGoxxJAmPxom8znxiDf74Kj1_n_wVY0_D9_gWbIlGECgAnRypEWWAdRVxHJGXTU4aIpW8AeMcD-ZSj4tmA26iRsXXk9z4JYP3MSgZn_ASbArIQ6ze00e-r221Fvib9aYOL6sIN80ygJVg1O_r988LXiimTQwBZeiVuBAhpsjOjhU82xHc887OWh3fBmc"/>
+              <span class="archive-card__badge archive-card__badge--success">آماده تحویل</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">Renault T High 520</h2>
+              <p class="archive-card__meta">مدل ۲۰۲۱ • کابین High • Euro 6</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۲۹۵,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">Optidriver AT2612</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۶×۲</dd>
+                </div>
+              </dl>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۷۹,۹۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--solid">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 6 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="Scania R450" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC82BqPry2mBqNQxVgbXm2EXkzod8vgMi0Un3hJEgOsGx2ivSMViDiv4v1d0pWC5gHtTlRKn2wipisNoR64Wx7qhcIx6Yrnv6HaeMLnqAgfKf_9HxCnFvi9q1dNh-DetxDuJsgM4G26E4MRhhFgpTDzDsHdwzfIkxCLzeqEficAWOYAu52C77oAmu8GIAay4tUGY6P7r-_4KZcV2vDMk3lnIxzGz0idZNAYPzer0w39n5LTpZ-YTOi8Xyq3QX_UIAYTscKYy0lI1PA"/>
+              <span class="archive-card__badge archive-card__badge--info">در گمرک (بازرگان)</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">Scania R450 Highline</h2>
+              <p class="archive-card__meta">مدل ۲۰۱۹ • Night Panel • Euro 6</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۳۸۵,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">Opticruise</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۴×۲</dd>
+                </div>
+              </dl>
+              <div class="archive-card__progress">
+                <div class="archive-card__progress-track" aria-hidden="true">
+                  <div class="archive-card__progress-fill archive-card__progress-fill--info" style="width: 55%"></div>
+                </div>
+                <p class="archive-card__progress-note text-caption-xs">۵۵٪ پیشرفت ترخیص</p>
+              </div>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۶۴,۵۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--outline">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 7 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="Volvo FH 460" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOIPNz4CvlFIt2m7ydEh8XwkffatT72XAmJGNSuhx0AYBp_d_UBuWBg7crnUYFqsD57vYEbh27Q9LqdRSOGoxxJAmPxom8znxiDf74Kj1_n_wVY0_D9_gWbIlGECgAnRypEWWAdRVxHJGXTU4aIpW8AeMcD-ZSj4tmA26iRsXXk9z4JYP3MSgZn_ASbArIQ6ze00e-r221Fvib9aYOL6sIN80ygJVg1O_r988LXiimTQwBZeiVuBAhpsjOjhU82xHc887OWh3fBmc"/>
+              <span class="archive-card__badge archive-card__badge--success">آماده تحویل</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">Volvo FH 460 Globetrotter</h2>
+              <p class="archive-card__meta">مدل ۲۰۲۰ • I-Park Cool • Euro 6</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۲۷۸,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">I-Shift</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۴×۲</dd>
+                </div>
+              </dl>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۷۱,۰۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--solid">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 8 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="DAF XG+" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu55cI7RDQR3vGYJBBwGvArzUYjkZAWHhYq0RKFLAol2JMRszcGZBSOXOztX0fTNDXKuQnu63jWRb1Tv-lY0XPel0gFdemyxyF8RA4sjNOIglphY_ScqdpxC_UIQPM9R_hv2GPQ981QY4asiNRPldsjukF6aZ6JXe6pI0zRTxM6rChAoa8dIBGqx1jwRpSabOzAA2urx3qf8jw-E5pgmhJrgY13V0NfBHgDL_qlhTiBhBEi2pLJ4LU-EGRxJCuIsAvD4K3HpjmcUw"/>
+              <span class="archive-card__badge archive-card__badge--transit">در مسیر ترانزیت</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">DAF XG+ 530 FT</h2>
+              <p class="archive-card__meta">مدل ۲۰۲۳ • کابین XG بزرگ • Euro 6</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۹۸,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">TraXon</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۴×۲</dd>
+                </div>
+              </dl>
+              <div class="archive-card__progress">
+                <div class="archive-card__progress-track" aria-hidden="true">
+                  <div class="archive-card__progress-fill archive-card__progress-fill--gold" style="width: 28%"></div>
+                </div>
+                <p class="archive-card__progress-note text-caption-xs">۲۸٪ مسیر ترانزیت</p>
+              </div>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۱۰۵,۰۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--outline">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 9 -->
+          <a class="archive-card" href="sigle.html">
+            <div class="archive-card__media">
+              <img class="archive-card__img" alt="Mercedes Arocs" width="640" height="360" loading="lazy"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC82BqPry2mBqNQxVgbXm2EXkzod8vgMi0Un3hJEgOsGx2ivSMViDiv4v1d0pWC5gHtTlRKn2wipisNoR64Wx7qhcIx6Yrnv6HaeMLnqAgfKf_9HxCnFvi9q1dNh-DetxDuJsgM4G26E4MRhhFgpTDzDsHdwzfIkxCLzeqEficAWOYAu52C77oAmu8GIAay4tUGY6P7r-_4KZcV2vDMk3lnIxzGz0idZNAYPzer0w39n5LTpZ-YTOi8Xyq3QX_UIAYTscKYy0lI1PA"/>
+              <span class="archive-card__badge archive-card__badge--info">در گمرک (بازرگان)</span>
+            </div>
+            <div class="archive-card__body">
+              <h2 class="archive-card__title text-headline-section">Mercedes-Benz Arocs 3348</h2>
+              <p class="archive-card__meta">مدل ۲۰۱۸ • سنگین • Euro 6</p>
+              <dl class="archive-card__specs">
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">کارکرد</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۴۵۵,۰۰۰ کیلومتر</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">گیربکس</dt>
+                  <dd class="archive-card__spec-value text-body-bold">PowerShift</dd>
+                </div>
+                <div class="archive-card__spec-row">
+                  <dt class="archive-card__spec-label">محور</dt>
+                  <dd class="archive-card__spec-value text-body-bold">۸×۴</dd>
+                </div>
+              </dl>
+              <div class="archive-card__progress">
+                <div class="archive-card__progress-track" aria-hidden="true">
+                  <div class="archive-card__progress-fill archive-card__progress-fill--info" style="width: 33%"></div>
+                </div>
+                <p class="archive-card__progress-note text-caption-xs">۳۳٪ پیشرفت ترخیص</p>
+              </div>
+              <div class="archive-card__footer">
+                <div class="archive-card__price-row">
+                  <span class="text-label-sm archive-card__price-label">قیمت پایه (یورو)</span>
+                  <span class="text-price-large archive-card__price">€ ۵۹,۸۰۰</span>
+                </div>
+                <span class="archive-card__btn archive-card__btn--solid">مشاهده جزئیات</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <nav class="archive-pagination" aria-label="صفحه‌بندی نتایج">
+          <button type="button" class="archive-pagination__btn" aria-label="صفحه قبلی">
+            <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">chevron_right</span>
+          </button>
+          <button type="button" class="archive-pagination__btn archive-pagination__btn--current" aria-current="page">۱</button>
+          <button type="button" class="archive-pagination__btn">۲</button>
+          <button type="button" class="archive-pagination__btn">۳</button>
+          <span class="archive-pagination__ellipsis" aria-hidden="true">...</span>
+          <button type="button" class="archive-pagination__btn">۱۴</button>
+          <button type="button" class="archive-pagination__btn" aria-label="صفحه بعد">
+            <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">chevron_left</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer site-footer--archive">
+    <div class="site-footer__archive-grid">
+      <div class="site-footer__archive-brand">
+        <a class="site-footer__brand site-footer__brand-link site-footer__archive-logo" href="index.html">جوکار تجارت</a>
+        <p class="site-footer__archive-desc">واردات تخصصی کشنده و قطعات اروپایی؛ همراه شما از قرارداد تا ترخیص.</p>
+      </div>
+      <div class="site-footer__archive-col">
+        <h2 class="site-footer__archive-heading">صفحات</h2>
+        <nav class="site-footer__archive-nav" aria-label="پیوندهای صفحهٔ موجودی">
+          <a href="index.html">خانه</a>
+          <a href="archive.html">موجودی خودروها</a>
+          <a href="abzar.html">محاسبه گمرکی</a>
+          <a href="khadamat.html">خدمات ما</a>
+          <a href="blog.html">وبلاگ</a>
+        </nav>
+      </div>
+      <div class="site-footer__archive-col">
+        <h2 class="site-footer__archive-heading">ارتباط</h2>
+        <nav class="site-footer__archive-nav" aria-label="ارتباط و درباره">
+          <a href="darbare.html">درباره ما</a>
+          <a href="tamass.html">تماس با ما</a>
+        </nav>
+        <p class="site-footer__archive-note text-caption-xs">پاسخ به درخواست مشاوره در ساعات کاری.</p>
+      </div>
+    </div>
+    <div class="site-footer__archive-bar">
+      <p class="site-footer__copy site-footer__copy--accent site-footer__archive-copy">© ۱۴۰۴ جوکار تجارت. تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>ابزارهای تخصصی و محاسبات لجستیک - جوکار تجارت</title>
+  <link rel="stylesheet" href="abzar.css"/>
+</head>
+<body class="page">
+  <header class="top-nav" role="banner">
+    <input class="top-nav__state" type="checkbox" id="top-nav-toggle"/>
+    <label class="top-nav__backdrop" for="top-nav-toggle" aria-hidden="true"></label>
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="index.html">جوکار تجارت</a>
+      <label class="top-nav__burger" for="top-nav-toggle">
+        <span class="visually-hidden">باز و بسته کردن فهرست</span>
+        <span class="material-symbols-outlined top-nav__icon-menu" aria-hidden="true">menu</span>
+        <span class="material-symbols-outlined top-nav__icon-close" aria-hidden="true">close</span>
+      </label>
+      <div class="top-nav__panel">
+        <div class="top-nav__panel-head">
+          <span class="top-nav__panel-title">فهرست</span>
+          <label class="top-nav__close" for="top-nav-toggle">
+            <span class="visually-hidden">بستن منو</span>
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </label>
+        </div>
+        <nav class="top-nav__menu" aria-label="ناوبری اصلی">
+          <a class="top-nav__link" href="index.html">خانه</a>
+          <a class="top-nav__link" href="archive.html">موجودی خودروها</a>
+          <a class="top-nav__link top-nav__link--active" href="abzar.html">محاسبه گمرکی</a>
+          <a class="top-nav__link" href="khadamat.html">خدمات ما</a>
+          <a class="top-nav__link" href="blog.html">وبلاگ</a>
+          <a class="top-nav__link" href="darbare.html">درباره ما</a>
+          <a class="top-nav__link" href="tamass.html">تماس با ما</a>
+        </nav>
+        <div class="top-nav__panel-foot">
+          <a class="btn btn--gold btn--nav-cta" href="tamass.html">مشاوره رایگان</a>
+        </div>
+      </div>
+      <div class="top-nav__cta">
+        <a class="btn btn--gold" href="tamass.html">مشاوره رایگان</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div
+        class="hero__bg-image"
+        role="img"
+        aria-label="بندر بارگیری و کانتینرها در گرگ‌ومیش"
+        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAg5IYIljYphYDlegGDSG9hBI8CdeibXtgt7qIJmrQIGBPQ0JPhNrWlyjeup6BzRD3TXiRR81l1UWxdb3Q9ycbyf_d4WbvSsbWDZmyISg6mFKp15pA4rQc2pvzmK3dbU8JRAyaWVOV40NWGycuUJcFMS7674KkpvBDNH1FoE4nUFDIoVrLaJ-U9-BEg1anbzTtxpSV6aT_R2Cdj3IHOOHWkfdcLsZzMCSL8Xn2Q2-efpge1ndbXI96uJ4_txXyLWvSx-risxD80LmA')"
+      ></div>
+      <div class="hero__bg-gradient" aria-hidden="true"></div>
+    </div>
+    <div class="hero__content">
+      <h1 class="hero__title">ابزارهای تخصصی و محاسبات لجستیک</h1>
+      <p class="hero__subtitle">محاسبه دقیق هزینه‌های واردات، مقایسه فنی کشنده‌ها و مدیریت مدارک با ابزارهای هوشمند جوکار تجارت.</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Calculator Section -->
+    <section>
+      <div class="section-head">
+        <span class="material-symbols-outlined material-symbols-outlined--lg section-head__icon" aria-hidden="true">calculate</span>
+        <h2 class="section-head__title">محاسبه‌گر هوشمند واردات</h2>
+      </div>
+      <div class="calculator-panel">
+        <div class="calculator-panel__form">
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="form-field__label" for="base-price">قیمت پایه (یورو)</label>
+              <input class="form-field__input" id="base-price" placeholder="مثال: 85000" type="number"/>
+            </div>
+            <div class="form-field">
+              <label class="form-field__label" for="tractor-type">نوع کشنده</label>
+              <select class="form-field__select" id="tractor-type">
+                <option>Volvo FH500 (مدل ۲۰۲۱)</option>
+                <option>DAF XF 480 (مدل ۲۰۲۲)</option>
+                <option>Scania R500 (مدل ۲۰۲۰)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-field__label" for="build-year">سال ساخت</label>
+              <select class="form-field__select" id="build-year">
+                <option>۲۰۲۳</option>
+                <option>۲۰۲۲</option>
+                <option>۲۰۲۱</option>
+                <option>۲۰۲۰</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-field__label" for="import-type">نوع واردات</label>
+              <select class="form-field__select" id="import-type">
+                <option>طرح نوسازی (اسقاط)</option>
+                <option>واردات آزاد</option>
+              </select>
+            </div>
+          </div>
+          <button type="button" class="btn btn--gold btn--gold-block">
+            <span class="material-symbols-outlined" aria-hidden="true">analytics</span>
+            <span>محاسبه هزینه نهایی</span>
+          </button>
+        </div>
+        <div class="results-card">
+          <div class="results-card__glow" aria-hidden="true"></div>
+          <h3 class="results-card__title">برآورد هزینه‌ها</h3>
+          <div class="results-card__rows">
+            <div class="results-row">
+              <span class="results-row__label">ارزش گمرکی (سیف)</span>
+              <span class="results-row__value">۴,۲۵۰,۰۰۰,۰۰۰ تومان</span>
+            </div>
+            <div class="results-row">
+              <span class="results-row__label">حقوق ورودی و عوارض</span>
+              <span class="results-row__value">۸۵۰,۰۰۰,۰۰۰ تومان</span>
+            </div>
+            <div class="results-row">
+              <span class="results-row__label">هزینه اسقاط (تخمینی)</span>
+              <span class="results-row__value">۱,۲۰۰,۰۰۰,۰۰۰ تومان</span>
+            </div>
+            <div class="results-row">
+              <span class="results-row__label">هزینه‌های جانبی (حمل، بیمه، ترخیص)</span>
+              <span class="results-row__value">۳۵۰,۰۰۰,۰۰۰ تومان</span>
+            </div>
+          </div>
+          <div class="results-card__total">
+            <div class="results-card__total-inner">
+              <span class="results-card__total-label">قیمت تمام شده تقریبی</span>
+              <span class="text-price-large results-card__total-value">
+                ۶,۶۵۰,۰۰۰,۰۰۰ <span class="text-muted-sm results-card__total-currency">تومان</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Comparison Section -->
+    <section>
+      <div class="section-head">
+        <span class="material-symbols-outlined material-symbols-outlined--lg section-head__icon" aria-hidden="true">compare_arrows</span>
+        <h2 class="section-head__title">مقایسه هوشمند برندها</h2>
+      </div>
+      <div class="brand-grid">
+        <article class="brand-card">
+          <div class="brand-card__media">
+            <div
+              class="brand-card__image"
+              role="img"
+              aria-label="کشنده ولوو سفید"
+              style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCKZfu3N7iIrUTMnvVm3utNUTRVMV-bA9GZH1URv8xoamjFlbtHLiG4VEfS6X9nVhHQKG-qhTN9TGTOWkfagVLx4kHgJ6GjrJJxqvFNPZ8mXRQfu9MWj-1_8nWLBfm5gqxz9LB1S_7Tu4U6yupDwGOkRRxAAOYLvdtuzBRrzByuoAJCjB7X01T2jGHZatMXO0cflUT6vva8NZqx5C3VfWwJV8_PSPG2XKucNqFhazJX9fM7v337dQVsuyEzU270NipE9ba-r6kFFGs')"
+            ></div>
+            <span class="brand-card__tag">Volvo</span>
+          </div>
+          <div class="brand-card__body">
+            <h3 class="brand-card__title">Volvo FH500</h3>
+            <ul class="brand-card__list">
+              <li><strong>قدرت موتور:</strong> <span>۵۰۰ اسب بخار</span></li>
+              <li><strong>مصرف سوخت (تخمینی):</strong> <span>۲۶ لیتر/۱۰۰km</span></li>
+              <li><strong>نوع کابین:</strong> <span>Globetrotter XL</span></li>
+              <li><strong>استاندارد آلایندگی:</strong> <span>Euro 6</span></li>
+            </ul>
+            <button type="button" class="btn btn--outline-gray">انتخاب برای مقایسه</button>
+          </div>
+        </article>
+
+        <article class="brand-card brand-card--selected">
+          <span class="brand-card__badge-compare">در حال مقایسه</span>
+          <div class="brand-card__media">
+            <div
+              class="brand-card__image"
+              role="img"
+              aria-label="کشنده داف آبی"
+              style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDKEdbxmeURh0-0-IUzw2EAxxe8P87es_tTQ4AKSmItd28qzKRNxme1IRs63vm7y_2TjhJJpXWXZzdzw6ljKwGNkMCj65xntujzlBgrmtSgxjYvhlwcN7pCVsk6n2YC9Y7GIq50XDChHLUKV1yqKxBrCPDCuioQLOiujxydUdBL9tbSW-Rt6gtWTAyBWwMhvA99eDAygz3Staf7DuBoXv7GWfe5MlJo0wbR74Ukh9b2kwX_E8XVncdKWZpDiX8CjQ9M-F7YVPLNIVY')"
+            ></div>
+            <span class="brand-card__tag">DAF</span>
+          </div>
+          <div class="brand-card__body">
+            <h3 class="brand-card__title">DAF XF 480</h3>
+            <ul class="brand-card__list">
+              <li><strong>قدرت موتور:</strong> <span>۴۸۰ اسب بخار</span></li>
+              <li><strong>مصرف سوخت (تخمینی):</strong> <span>۲۵.۵ لیتر/۱۰۰km</span></li>
+              <li><strong>نوع کابین:</strong> <span>Super Space Cab</span></li>
+              <li><strong>استاندارد آلایندگی:</strong> <span>Euro 6</span></li>
+            </ul>
+            <button type="button" class="btn btn--gold-soft">
+              <span class="material-symbols-outlined material-symbols-outlined--sm" aria-hidden="true">check</span>
+              <span>انتخاب شده</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="brand-card">
+          <div class="brand-card__media brand-card__media--placeholder">
+            <span class="material-symbols-outlined material-symbols-outlined--2xl brand-card__placeholder-icon" aria-hidden="true">local_shipping</span>
+          </div>
+          <div class="brand-card__body brand-card__body--center">
+            <span class="material-symbols-outlined material-symbols-outlined--xl brand-card__add-icon" aria-hidden="true">add_circle</span>
+            <h3 class="brand-card__add-title">افزودن خودرو به مقایسه</h3>
+            <p class="brand-card__add-text">مدل مورد نظر خود را از لیست انتخاب کنید تا در کنار مدل‌های دیگر مقایسه شود.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Checklist Section -->
+    <section>
+      <div class="section-head">
+        <span class="material-symbols-outlined material-symbols-outlined--lg section-head__icon" aria-hidden="true">checklist</span>
+        <h2 class="section-head__title">چک‌لیست مدارک واردات</h2>
+      </div>
+      <div class="checklist-layout">
+        <div class="checklist-main">
+          <h3 class="checklist-main__title">مدارک مورد نیاز جهت ترخیص</h3>
+          <div class="checklist-main__items">
+            <label class="checklist-item">
+              <div class="checklist-item__checkbox-wrap">
+                <input class="checklist-item__checkbox" type="checkbox" checked/>
+              </div>
+              <div>
+                <h4 class="checklist-item__title">کارت بازرگانی معتبر</h4>
+                <p class="checklist-item__desc">کارت بازرگانی باید به نام شخص واردکننده و دارای اعتبار کافی باشد.</p>
+              </div>
+            </label>
+            <label class="checklist-item">
+              <div class="checklist-item__checkbox-wrap">
+                <input class="checklist-item__checkbox" type="checkbox"/>
+              </div>
+              <div>
+                <h4 class="checklist-item__title">پروفرما اینویس (پیش‌فاکتور)</h4>
+                <p class="checklist-item__desc">تاییدیه رسمی از فروشنده اروپایی شامل مشخصات دقیق شاسی و موتور.</p>
+              </div>
+            </label>
+            <label class="checklist-item">
+              <div class="checklist-item__checkbox-wrap">
+                <input class="checklist-item__checkbox" type="checkbox"/>
+              </div>
+              <div>
+                <h4 class="checklist-item__title">گواهی مبدا (Certificate of Origin)</h4>
+                <p class="checklist-item__desc">سندی که نشان می‌دهد خودرو در کدام کشور تولید شده است.</p>
+              </div>
+            </label>
+            <label class="checklist-item">
+              <div class="checklist-item__checkbox-wrap">
+                <input class="checklist-item__checkbox" type="checkbox"/>
+              </div>
+              <div>
+                <h4 class="checklist-item__title">بارنامه (Bill of Lading)</h4>
+                <p class="checklist-item__desc">سند حمل و نقل بین‌المللی که توسط شرکت حمل صادر می‌شود.</p>
+              </div>
+            </label>
+          </div>
+        </div>
+        <aside class="tips-sidebar">
+          <div class="tips-card">
+            <div class="tips-card__head">
+              <span class="material-symbols-outlined" aria-hidden="true">lightbulb</span>
+              <h3>نکات کارشناسی</h3>
+            </div>
+            <ul class="tips-card__list">
+              <li>همیشه کپی برابر اصل مدارک را در یک پوشه جداگانه همراه داشته باشید.</li>
+              <li>پیش از ثبت سفارش، از انطباق استاندارد آلایندگی (Euro 6) با قوانین داخلی اطمینان حاصل کنید.</li>
+              <li>اعتبار گواهی اسقاط خود را پیش از ورود محموله به گمرک بررسی کنید تا از هزینه‌های انبارداری جلوگیری شود.</li>
+            </ul>
+            <div class="tips-card__actions">
+              <a class="btn btn--info-outline" href="tamass.html">
+                <span class="material-symbols-outlined" aria-hidden="true">download</span>
+                <span>دانلود فرم‌های خام گمرکی</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner site-footer__inner--stack">
+      <a class="site-footer__brand site-footer__brand-link" href="index.html">جوکار تجارت</a>
+      <nav class="site-footer__sitemap" aria-label="نقشهٔ سایت">
+        <a href="index.html">خانه</a>
+        <a href="archive.html">موجودی خودروها</a>
+        <a href="abzar.html">محاسبه گمرکی</a>
+        <a href="khadamat.html">خدمات ما</a>
+        <a href="blog.html">وبلاگ</a>
+        <a href="darbare.html">درباره ما</a>
+        <a href="tamass.html">تماس با ما</a>
+      </nav>
+      <p class="site-footer__copy">© ۱۴۰۴ جوکار تجارت. تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+</body>
+</html>
