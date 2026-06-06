@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'JOKAR_TEJARAT_VERSION', '1.11.1' );
+define( 'JOKAR_TEJARAT_VERSION', '1.11.2' );
 define( 'JOKAR_TEJARAT_DIR', get_template_directory() );
 define( 'JOKAR_TEJARAT_URI', get_template_directory_uri() );
 

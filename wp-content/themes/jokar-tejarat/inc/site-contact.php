@@ -33,7 +33,7 @@ function jokar_get_site_phone_href() {
  * @return string
  */
 function jokar_get_site_email() {
-	return apply_filters( 'jokar_site_email', 'info@jokartejarat.com' );
+	return apply_filters( 'jokar_site_email', 'jahromAirlines@gmail.com' );
 }
 
 /**
@@ -43,13 +43,13 @@ function jokar_get_site_email() {
  * @return string
  */
 function jokar_get_site_address( $multiline = false ) {
-	$single = 'استان هرمزگان، بندر عباس، محله پشت شهر، بلوار صیادان';
-	$lines  = "استان هرمزگان\nبندر عباس، محله پشت شهر، بلوار صیادان";
-
-	$address = apply_filters( 'jokar_site_address', $single );
+	$address = apply_filters(
+		'jokar_site_address',
+		'تهران، خیابان جنت‌آباد مرکزی، خیابان مخبری، پلاک ۲۱۹'
+	);
 
 	if ( $multiline ) {
-		return apply_filters( 'jokar_site_address_multiline', $lines );
+		return $address;
 	}
 
 	return $address;

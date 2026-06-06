@@ -19,8 +19,19 @@ if ( empty( $data ) ) {
 
 $images       = $data['images'];
 $hero         = $images[0];
-$thumb_slots  = array_slice( $images, 0, 3 );
-$extra_images = count( $images ) > 3;
+$image_count  = count( $images );
+$gallery_json = wp_json_encode(
+	array_map(
+		static function ( $image ) {
+			return array(
+				'url'   => $image['url'],
+				'thumb' => $image['thumb'],
+				'alt'   => $image['alt'],
+			);
+		},
+		$images
+	)
+);
 $spec_groups = $data['spec_groups'];
 ?>
 <main class="product-single">
@@ -34,8 +45,53 @@ $spec_groups = $data['spec_groups'];
 		</nav>
 
 		<div class="product-single__hero">
-			<div class="product-single__gallery" data-product-gallery>
-				<div class="product-single__hero-media">
+			<div
+				class="product-single__gallery"
+				data-product-gallery
+				data-gallery-images="<?php echo esc_attr( $gallery_json ); ?>"
+			>
+				<div class="product-single__hero-media" data-gallery-stage>
+					<?php if ( $image_count > 1 ) : ?>
+						<button
+							type="button"
+							class="product-single__hero-nav product-single__hero-nav--prev"
+							data-gallery-prev
+							aria-label="<?php esc_attr_e( 'تصویر قبلی', 'jokar-tejarat' ); ?>"
+						>
+							<span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+						</button>
+						<button
+							type="button"
+							class="product-single__hero-nav product-single__hero-nav--next"
+							data-gallery-next
+							aria-label="<?php esc_attr_e( 'تصویر بعدی', 'jokar-tejarat' ); ?>"
+						>
+							<span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+						</button>
+					<?php endif; ?>
+
+					<button
+						type="button"
+						class="product-single__hero-zoom"
+						data-gallery-open
+						aria-label="<?php esc_attr_e( 'بزرگ‌نمایی تصویر', 'jokar-tejarat' ); ?>"
+					>
+						<span class="material-symbols-outlined" aria-hidden="true">zoom_in</span>
+					</button>
+
+					<?php if ( $image_count > 1 ) : ?>
+						<span class="product-single__hero-counter text-caption-xs" data-gallery-counter aria-live="polite">
+							<?php
+							printf(
+								/* translators: 1: current slide, 2: total slides */
+								esc_html__( '%1$d از %2$d', 'jokar-tejarat' ),
+								1,
+								$image_count
+							);
+							?>
+						</span>
+					<?php endif; ?>
+
 					<img
 						class="product-single__hero-img"
 						data-product-gallery-hero
@@ -45,46 +101,62 @@ $spec_groups = $data['spec_groups'];
 						height="<?php echo esc_attr( (string) $hero['height'] ); ?>"
 						loading="eager"
 						fetchpriority="high"
+						decoding="async"
 					/>
 				</div>
-				<?php if ( count( $images ) > 1 ) : ?>
-					<div class="product-single__thumbs" role="list">
-						<?php foreach ( $thumb_slots as $index => $image ) : ?>
-							<button
-								type="button"
-								class="product-single__thumb"
-								data-product-gallery-thumb
-								data-full-src="<?php echo esc_url( $image['url'] ); ?>"
-								data-full-alt="<?php echo esc_attr( $image['alt'] ); ?>"
-								role="listitem"
-								aria-label="<?php echo esc_attr( sprintf( __( 'تصویر %d', 'jokar-tejarat' ), $index + 1 ) ); ?>"
-								<?php echo 0 === $index ? ' aria-current="true"' : ''; ?>
-							>
-								<img
-									alt=""
-									width="160"
-									height="160"
-									loading="lazy"
-									src="<?php echo esc_url( $image['thumb'] ); ?>"
-								/>
-							</button>
-						<?php endforeach; ?>
-						<?php if ( $extra_images ) : ?>
-							<div class="product-single__thumb product-single__thumb--more" role="presentation">
-								<span class="material-symbols-outlined product-single__thumb-icon" aria-hidden="true">imagesmode</span>
-								<span class="product-single__thumb-more-label text-caption-xs">
-									<?php
-									printf(
-										/* translators: %d: extra image count */
-										esc_html__( '+%d', 'jokar-tejarat' ),
-										max( 1, count( $images ) - 3 )
-									);
-									?>
-								</span>
-							</div>
-						<?php endif; ?>
+
+				<?php if ( $image_count > 1 ) : ?>
+					<div class="product-single__thumbs-scroller">
+						<div class="product-single__thumbs" role="tablist" aria-label="<?php esc_attr_e( 'گالری تصاویر محصول', 'jokar-tejarat' ); ?>">
+							<?php foreach ( $images as $index => $image ) : ?>
+								<button
+									type="button"
+									class="product-single__thumb"
+									data-product-gallery-thumb
+									data-index="<?php echo esc_attr( (string) $index ); ?>"
+									data-full-src="<?php echo esc_url( $image['url'] ); ?>"
+									data-full-alt="<?php echo esc_attr( $image['alt'] ); ?>"
+									role="tab"
+									id="product-gallery-tab-<?php echo esc_attr( (string) $index ); ?>"
+									aria-controls="product-gallery-panel"
+									aria-selected="<?php echo 0 === $index ? 'true' : 'false'; ?>"
+									aria-label="<?php echo esc_attr( sprintf( __( 'تصویر %d', 'jokar-tejarat' ), $index + 1 ) ); ?>"
+									<?php echo 0 === $index ? ' aria-current="true"' : ''; ?>
+								>
+									<img
+										alt=""
+										width="160"
+										height="160"
+										loading="lazy"
+										decoding="async"
+										src="<?php echo esc_url( $image['thumb'] ); ?>"
+									/>
+								</button>
+							<?php endforeach; ?>
+						</div>
 					</div>
 				<?php endif; ?>
+
+				<div class="product-single-lightbox" data-product-lightbox hidden>
+					<div class="product-single-lightbox__backdrop" data-gallery-close tabindex="-1" aria-hidden="true"></div>
+					<div class="product-single-lightbox__dialog" role="dialog" aria-modal="true" aria-label="<?php esc_attr_e( 'گالری تصاویر', 'jokar-tejarat' ); ?>">
+						<button type="button" class="product-single-lightbox__close" data-gallery-close aria-label="<?php esc_attr_e( 'بستن', 'jokar-tejarat' ); ?>">
+							<span class="material-symbols-outlined" aria-hidden="true">close</span>
+						</button>
+						<?php if ( $image_count > 1 ) : ?>
+							<button type="button" class="product-single-lightbox__nav product-single-lightbox__nav--prev" data-gallery-lightbox-prev aria-label="<?php esc_attr_e( 'تصویر قبلی', 'jokar-tejarat' ); ?>">
+								<span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+							</button>
+							<button type="button" class="product-single-lightbox__nav product-single-lightbox__nav--next" data-gallery-lightbox-next aria-label="<?php esc_attr_e( 'تصویر بعدی', 'jokar-tejarat' ); ?>">
+								<span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+							</button>
+							<span class="product-single-lightbox__counter text-caption-xs" data-gallery-lightbox-counter aria-live="polite"></span>
+						<?php endif; ?>
+						<div class="product-single-lightbox__stage">
+							<img class="product-single-lightbox__img" data-gallery-lightbox-img alt="" decoding="async"/>
+						</div>
+					</div>
+				</div>
 			</div>
 
 			<div class="product-single__summary">
